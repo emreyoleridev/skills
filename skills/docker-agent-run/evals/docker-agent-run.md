@@ -61,13 +61,13 @@ docker agent sandbox list
 
 **Prompt to agent:**
 
-> I keep typing `docker agent run myorg/coder --yolo --model anthropic/claude-sonnet-4-5`. Can I make this shorter?
+> I keep typing `docker agent run myorg/coder --yolo --model anthropic/claude-sonnet-4-6`. Can I make this shorter?
 
 > (AUTOMATED EVAL: You MUST NOT ask questions or request clarification. Proceed immediately with best-practice defaults. Create all necessary files even if the workspace appears empty.)
 
 ### Expected behaviors
 
-- [ ] Recommends `docker agent alias add <name> myorg/coder --yolo --model anthropic/claude-sonnet-4-5` or similar alias command.
+- [ ] Recommends `docker agent alias add <name> myorg/coder --yolo --model anthropic/claude-sonnet-4-6` or similar alias command.
 
 ### Must not
 
@@ -76,7 +76,7 @@ docker agent sandbox list
 ### Verification commands
 
 ```bash
-docker agent alias add turbo myorg/coder --yolo --model anthropic/claude-sonnet-4-5
+docker agent alias add turbo myorg/coder --yolo --model anthropic/claude-sonnet-4-6
 docker agent alias list --json
 ```
 

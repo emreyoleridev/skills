@@ -27,6 +27,9 @@ for distribution releases.
 
 ### Fixed
 
+- `docker-agent-config` and `docker-agent-run` examples now use
+  `claude-sonnet-4-6` instead of `claude-sonnet-4-5`, which Anthropic retires on
+  2026-11-30.
 - Live skill eval cleanup no longer treats a failed resource listing as empty,
   and force-removes only resources created during the run that the agent's
   own CLI calls named or the scenario declares in `cleanup.owned_names`, so a
